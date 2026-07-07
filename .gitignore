@@ -1,7 +1,62 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage and caches
+coverage
+*.lcov
+.nyc_output
+.cache
+.parcel-cache
+.vite
+.vite/
+.eslintcache
+.stylelintcache
+
+# Dependency directories
 node_modules
+node_modules/
+jspm_packages/
+bower_components
+web_modules/
+
+# Build output
 dist
+out
+build/Release
+.next
+.nuxt
+.output
+.svelte-kit/
+.docusaurus
+
+# Environment and secrets
 .env
 .env.*
 !.env.example
-npm-debug.log*
+
+# App runtime files
 uploads
+
+# Package artifacts
+*.tgz
+.npm
+.pnpm-store
+.yarn-integrity
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
